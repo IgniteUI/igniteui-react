@@ -1,11 +1,12 @@
-## [Unreleased]
+## 19.11.1 - 2026-12-09
+
+### Changed
+- Updated the grids dependency of `igniteui-react-grids`:
+    - igniteui-webcomponents-grids: ~7.4.0 -> ~7.4.1
 
 ### Fixed
-- `IgrChat` types ([#234](https://github.com/IgniteUI/igniteui-react/issues/234)):
-    - A value typed `IgrChatOptions` is assignable to `options` again.
-    - `IgrChatOptions`, `ChatRenderers` and `ChatTemplateRenderer` renderers return React nodes, not `unknown`. They no longer accept renderers that return lit templates.
-- Skills:
-    - Documented that boolean values for `aria-*` and `data-*` attributes on `Igr*` components must be passed as the strings `'true'` / `'false'`, not as booleans. React 19 writes a boolean `true` on a custom element as an empty attribute ([#221](https://github.com/IgniteUI/igniteui-react/issues/221)).
+- `IgrChat`: an object typed `IgrChatOptions` can be passed to `options` again. `IgrChatOptions`, `ChatRenderers` and `ChatTemplateRenderer` now expect renderers that return React nodes, as `options` does. Renderers that return lit templates no longer compile ([#235](https://github.com/IgniteUI/igniteui-react/pull/235), [#234](https://github.com/IgniteUI/igniteui-react/issues/234)).
+- Skills: the components skill now says to pass booleans for `aria-*` and `data-*` attributes as the strings `'true'` / `'false'`. React 19 writes `true` on a custom element as an empty attribute, so `aria-checked={true}` loses its state ([#236](https://github.com/IgniteUI/igniteui-react/pull/236), [#221](https://github.com/IgniteUI/igniteui-react/issues/221)).
 
 ## 19.11.0 - 2026-11-17
 
