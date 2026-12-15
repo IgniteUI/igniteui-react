@@ -24,6 +24,33 @@
       "version": "19.11.0-poc.4",
       "description": "PoC only, synthetic: renames show() calls on IgrCombo refs to toggle()",
       "factory": "./19.11.0-poc.4/combo-method-rename.js"
+    },
+    "event-props-on-prefix": {
+      "version": "19.0.0",
+      "description": "PoC only, real 19.0.0 change: renames 18.x event props to on* names and adapts (sender, args) handlers to (event)",
+      "factory": "./19.0.0/event-props-on-prefix.js"
+    },
+    "prop-string-values": {
+      "version": "19.0.0",
+      "description": "PoC only, real 19.0.0 change: converts string values of boolean, number and string-union props",
+      "factory": "./19.0.0/prop-string-values.js"
+    },
+    "enum-string-literals": {
+      "version": "19.0.0",
+      "description": "PoC only, real 19.0.0 change: replaces members of 18.x enums, types only in 19, by their string values",
+      "factory": "./19.0.0/enum-string-literals.js"
+    },
+    "remove-obsolete-module-registration": {
+      "version": "19.0.0",
+      "description": "PoC only, real 19.0.0 change: removes register() calls and imports of module classes igniteui-react 19 no longer exports",
+      "factory": "./19.0.0/module-registration.js#removeObsoleteModules"
+    },
+    "remove-deprecated-module-registration": {
+      "version": "19.0.0",
+      "optional": true,
+      "recommended": true,
+      "description": "PoC only, real 19.0.0 change: removes register() calls of deprecated module classes, which components now do themselves",
+      "factory": "./19.0.0/module-registration.js#removeDeprecatedModules"
     }
   }
 }
