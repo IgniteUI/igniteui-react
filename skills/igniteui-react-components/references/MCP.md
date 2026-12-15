@@ -28,16 +28,20 @@ Pass the doc `name` field from `list_components` to `get_doc`, not the human-rea
 
 If `list_components` is unavailable, add the server config, then tell the user to reload the editor so the tools activate. Do not block on it — this skill works without MCP; fall back to the installed `.d.ts` files under `node_modules/igniteui-webcomponents/components/` and `node_modules/igniteui-webcomponents-grids/grids/lib/`, which carry `@slot`, `@csspart`, `@fires`, and `@cssproperty` annotations.
 
-VS Code — `.vscode/mcp.json`:
+VS Code, Claude Code and GitHub Copilot — `.mcp.json` in the workspace root (the older `.vscode/mcp.json` with a `servers` key is deprecated):
 
 ```json
 {
-  "servers": {
-    "igniteui-cli": { "command": "npx", "args": ["-y", "igniteui-cli", "mcp"] }
+  "mcpServers": {
+    "igniteui-cli": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "igniteui-cli", "mcp"]
+    }
   }
 }
 ```
 
-Cursor (`.cursor/mcp.json`) and Claude Desktop (`%APPDATA%\Claude\claude_desktop_config.json` on Windows, `~/Library/Application Support/Claude/claude_desktop_config.json` on macOS) use the same entry under an `mcpServers` key instead of `servers`. JetBrains: **Settings → Tools → AI Assistant → MCP Servers**, command `npx`, arguments `-y igniteui-cli mcp`.
+Cursor (`.cursor/mcp.json`) and Claude Desktop (`%APPDATA%\Claude\claude_desktop_config.json` on Windows, `~/Library/Application Support/Claude/claude_desktop_config.json` on macOS) use the same entry under the `mcpServers` key. JetBrains: **Settings → Tools → AI Assistant → MCP Servers**, command `npx`, arguments `-y igniteui-cli mcp`.
 
 `npx -y` resolves whether or not `igniteui-cli` is already installed locally.

@@ -111,12 +111,13 @@ Sequence: `create_palette` → `create_typography` / `create_elevations` → `cr
 
 **Never overwrite an existing stylesheet.** Propose generated theme code as an edit the user reviews.
 
-VS Code — `.vscode/mcp.json` (Cursor and Claude Desktop use the same entry under `mcpServers`):
+VS Code, Claude Code and GitHub Copilot — `.mcp.json` in the workspace root (the older `.vscode/mcp.json` with a `servers` key is deprecated; Cursor and Claude Desktop use the same entry under `mcpServers`):
 
 ```json
 {
-  "servers": {
+  "mcpServers": {
     "igniteui-theming": {
+      "type": "stdio",
       "command": "npx",
       "args": ["-y", "igniteui-theming", "igniteui-theming-mcp"]
     }
