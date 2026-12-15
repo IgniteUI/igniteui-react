@@ -1,3 +1,8 @@
+## Unreleased
+
+### Changed
+- Skills: the components and theming skills set up their MCP servers in `.mcp.json` at the workspace root, under the `mcpServers` key with `"type": "stdio"`. VS Code, Claude Code and GitHub Copilot read this file. The older `.vscode/mcp.json` with a `servers` key is deprecated ([#241](https://github.com/IgniteUI/igniteui-react/pull/241)).
+
 ## 19.11.1 - 2026-12-09
 
 ### Changed
