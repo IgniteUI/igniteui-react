@@ -31,6 +31,7 @@ Copy the skill folders into the directory your agent reads:
 | --- | --- |
 | Claude Code | `.claude/skills/` |
 | GitHub Copilot | `.agents/skills/` |
+| Antigravity | `.agents/skills/` |
 | Cursor, Windsurf, others | see the agent's documentation |
 
 Keep each skill's `SKILL.md` alongside its `references/` folder (when present) — the reference files are loaded on demand and the relative links between skills assume the layout is preserved.
