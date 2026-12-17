@@ -1,3 +1,8 @@
+## Unreleased
+
+### Changed
+- Skills: the components and theming skills add the MCP server setup for Antigravity (`.agents/mcp_config.json`) and Gemini CLI (`.gemini/settings.json`). The skills README lists `.agents/skills/` as the skills folder for Antigravity.
+
 ## 19.11.1 - 2026-12-09
 
 ### Changed

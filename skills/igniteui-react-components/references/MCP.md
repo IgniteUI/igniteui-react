@@ -41,3 +41,5 @@ VS Code — `.vscode/mcp.json`:
 Cursor (`.cursor/mcp.json`) and Claude Desktop (`%APPDATA%\Claude\claude_desktop_config.json` on Windows, `~/Library/Application Support/Claude/claude_desktop_config.json` on macOS) use the same entry under an `mcpServers` key instead of `servers`. JetBrains: **Settings → Tools → AI Assistant → MCP Servers**, command `npx`, arguments `-y igniteui-cli mcp`.
 
 `npx -y` resolves whether or not `igniteui-cli` is already installed locally.
+
+Antigravity reads the entry from `.agents/mcp_config.json` and Gemini CLI from `.gemini/settings.json`, both under `mcpServers` without `type`.

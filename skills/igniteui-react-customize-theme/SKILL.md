@@ -124,6 +124,8 @@ VS Code — `.vscode/mcp.json` (Cursor and Claude Desktop use the same entry und
 }
 ```
 
+Antigravity reads the entry from `.agents/mcp_config.json` and Gemini CLI from `.gemini/settings.json`, both under `mcpServers` without `type`.
+
 ## Reference
 
 - [CSS-THEMING.md](./references/CSS-THEMING.md) — scoping patterns, CSS Modules, light/dark switching, inline overrides
