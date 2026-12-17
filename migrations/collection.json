@@ -51,6 +51,11 @@
       "recommended": true,
       "description": "PoC only, real 19.0.0 change: removes register() calls of deprecated module classes, which components now do themselves",
       "factory": "./19.0.0/module-registration.js#removeDeprecatedModules"
+    },
+    "tooltip-with-arrow": {
+      "version": "19.5.0",
+      "description": "PoC only, real 19.5.0 change: replaces the removed disableArrow of IgrTooltip by the inverted withArrow",
+      "factory": "./19.5.0/tooltip-with-arrow.js"
     }
   }
 }
